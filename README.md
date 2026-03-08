@@ -11,6 +11,7 @@ Personal terminal environment setup for Ubuntu 22.04+ (GNOME/Wayland).
 | `03_tmux.sh` | tmux | `~/.tmux.conf` |
 | `04_tmuxinator.sh` | tmuxinator (via gem) | — |
 | `05_ohmybash.sh` | Oh My Bash + cvar theme | `~/.oh-my-bash/`, `~/.bashrc` |
+| `06_nautilus_terminator.sh` | python3-nautilus | `~/.local/share/nautilus-python/extensions/` |
 
 ## Prompt theme (`cvar`)
 
@@ -112,6 +113,9 @@ Or simply open a new Terminator window.
 **Git segment doesn't appear**
 → You are not inside a git repository. The segment only shows in git repos.
 
+**"Open Terminator Here" not showing in Nautilus right-click**
+→ Make sure `python3-nautilus` is installed and restart Nautilus: `nautilus -q && nautilus &`
+
 **`ros2` / `as2` commands not found after install**
 → Your ROS/Aerostack2 sources weren't restored. Copy the relevant `source`
   lines from your old `~/.bashrc.omb-backup-*` into `~/.bashrc`.
@@ -128,12 +132,15 @@ Or simply open a new Terminator window.
 │   ├── 02_terminator.sh
 │   ├── 03_tmux.sh
 │   ├── 04_tmuxinator.sh
-│   └── 05_ohmybash.sh
+│   ├── 05_ohmybash.sh
+│   └── 06_nautilus_terminator.sh
 ├── configs/
 │   ├── terminator/
 │   │   └── config
-│   └── tmux/
-│       └── .tmux.conf
+│   ├── tmux/
+│   │   └── .tmux.conf
+│   └── nautilus/
+│       └── open-terminator.py
 └── README.md
 ```
 

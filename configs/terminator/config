@@ -1,7 +1,12 @@
 [global_config]
 [keybindings]
+  go_left = <Primary><Shift>Left
+  go_right = <Primary><Shift>Right
+  resize_left = ""
+  resize_right = ""
 [profiles]
   [[default]]
+    cursor_color = "#aaaaaa"
     font = JetBrainsMono Nerd Font Mono 12
     use_system_font = False
 [layouts]

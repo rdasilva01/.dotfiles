@@ -26,6 +26,7 @@ SCRIPTS=(
   "scripts/03_tmux.sh"
   "scripts/04_tmuxinator.sh"
   "scripts/05_ohmybash.sh"
+  "scripts/06_nautilus_terminator.sh"
 )
 
 for script in "${SCRIPTS[@]}"; do
